@@ -1,0 +1,67 @@
+.education {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 32px;
+}
+.education__body {
+  flex: 1;
+  display: grid;
+  gap: 12px;
+}
+.education__body h3 {
+  font-size: 1.4rem;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.education__uni {
+  color: #c4b5fd;
+  font-weight: 600;
+}
+.education__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+}
+.education__meta li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.education__body .chips {
+  margin-top: 6px;
+}
+.education__cgpa {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  min-width: 108px;
+  padding: 16px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(34, 211, 238, 0.25);
+  background: rgba(34, 211, 238, 0.06);
+}
+.education__cgpa-value {
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #67e8f9;
+}
+.education__cgpa-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .education {
+    flex-direction: column;
+    padding: 24px;
+  }
+  .education__cgpa {
+    align-self: stretch;
+  }
+}
